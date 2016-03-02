@@ -1,10 +1,3 @@
-Welcome to the skipfish wiki!
-
-# Name
-skipfish - web application security scanner
-
-# Synopsis
-
 skipfish [options] -o output-directory [ start-url | @url-file [ start-url2 ... ]]
 
 # Description
