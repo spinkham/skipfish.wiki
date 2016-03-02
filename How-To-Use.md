@@ -208,7 +208,7 @@ EXPERIMENTAL: Disables all injection tests for this scan and limits the scan to 
 
 # Reporting Options
 
--o/--output <dir>
+-o/--output
 
 The report wil be written to this location. The directory is one of the two mandatory options and must not exist upon starting the scan.
 
